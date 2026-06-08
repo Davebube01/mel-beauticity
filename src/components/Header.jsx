@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { Search, User, ShoppingBag, Menu, X, Sun, Moon } from 'lucide-react';
 import { Button } from './ui/button';
 import { cn } from '@/lib/utils';
+import logo from '../assets/mel.jpeg';
 
 export default function Header({ cartCount, onOpenCart }) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -29,7 +30,8 @@ export default function Header({ cartCount, onOpenCart }) {
           {/* Logo */}
           <div className="flex items-center">
             <Link to="/" className="text-2xl font-bold tracking-widest text-primary">
-              GLOW
+              {/* <img src={logo} alt="" className='w-20' /> */}
+              MEL
             </Link>
           </div>
 

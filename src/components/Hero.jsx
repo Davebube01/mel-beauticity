@@ -25,7 +25,7 @@ export default function Hero() {
             Discover premium skincare formulated with clean, effective ingredients for radiant, healthy-looking skin.
           </p>
           <div className="flex flex-wrap gap-4 pt-4">
-            <Button size="lg" className="bg-[#D65F5F] hover:bg-[#b54b4b] text-white border-none rounded-md px-10 h-12 text-base">
+            <Button size="lg" className="bg-primary hover:bg-primary/80 text-white border-none rounded-md px-10 h-12 text-base">
               Shop Now <span className="ml-2">→</span>
             </Button>
             <Button size="lg" variant="outline" className="bg-white/10 hover:bg-white/20 text-white border-white rounded-md px-10 h-12 text-base backdrop-blur-sm">

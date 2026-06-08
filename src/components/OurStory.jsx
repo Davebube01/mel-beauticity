@@ -29,7 +29,7 @@ export default function OurStory() {
         <div className="grid gap-12 lg:grid-cols-2 lg:gap-24 items-center">
           {/* Left Column: Text */}
           <div className="space-y-6">
-            <span className="text-sm font-bold tracking-widest text-[#D65F5F] uppercase">Our Story</span>
+            <span className="text-sm font-bold tracking-widest text-primary uppercase">Our Story</span>
             <h2 className="text-4xl font-bold tracking-tight sm:text-5xl font-serif text-slate-900">Beauty That Does Good</h2>
             <div className="space-y-6 text-lg text-slate-600 leading-relaxed">
               <p>
@@ -52,7 +52,7 @@ export default function OurStory() {
             {pillars.map((pillar) => (
               <Card key={pillar.title} className="border-none shadow-sm bg-slate-50/80 hover:bg-slate-50 transition-colors">
                 <CardContent className="flex items-start gap-4 p-6">
-                  <div className="min-w-12 h-12 rounded-full bg-[#fce7e7] flex items-center justify-center text-[#D65F5F]">
+                  <div className="min-w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
                     <pillar.icon className="w-6 h-6" />
                   </div>
                   <div>
